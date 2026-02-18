@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+	"-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+	"http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+	
+<hibernate-configuration>
+	<session-factory>
+		<!-- Database Property-->
+		<property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+		<property name="hibernate.connection.url">jdbc:postgresql://localhost/hdb</property>
+		<property name="hibernate.connection.user">root</property>
+		<property name="hibernate.connection.password">root@123</property>
+		
+		<!-- Hibernate property-->
+		
+		<property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+		<property name="hibernate.show_sql">true</property>
+		
+		 <!--
+		<property name="hibernate.hbm2ddl.auto">update</property>
+		<property name="hibernate.format_sql">true</property>
+		-->
+		<!-- Mapping file-->
+		
+		<mapping class="com.divesh.entities.Student"/>
+		<mapping class="com.divesh.entities.Employee"/>
+		<mapping class="com.divesh.entities.GrievanceActionLog"/>
+		<mapping class="com.divesh.entities.Grievance"/> 
+		<mapping class="com.divesh.entities.Category"/>
+		<mapping class="com.divesh.entities.Department"/>
+		<mapping class="com.divesh.entities.GrievanceAttachments"/>
+		<mapping class="com.divesh.entities.Admin"/>
+		
+		
+	</session-factory>
+</hibernate-configuration>
